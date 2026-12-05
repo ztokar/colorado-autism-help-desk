@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ztokar/colorado-autism-help-desk",
+  "title": "Colorado Autism Help Desk by Budding Futures ABA",
+  "description": "Colorado autism help: county contacts, Medicaid ABA steps and ABA terms, by Budding Futures ABA",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.buddingfuturesaba.com/autism-help-desk",
+  "repository": {
+    "url": "https://github.com/ztokar/colorado-autism-help-desk",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.buddingfuturesaba.com/api/mcp"
+    }
+  ]
+}

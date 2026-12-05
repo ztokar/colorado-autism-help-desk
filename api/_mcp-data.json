@@ -1,0 +1,452 @@
+{
+ "site": "https://www.buddingfuturesaba.com",
+ "agencies_read": "2026-11-09",
+ "statewide": {
+  "ei_line": "833-733-3734",
+  "ei_referral_page": "https://dcfs.my.salesforce-sites.com/eicolorado/EI_QuickLinks?p=home&s=Make-a-Referral&lang=en",
+  "cma_directory": "https://hcpf.colorado.gov/case-management-agency-directory",
+  "rae_page": "https://www.healthfirstcolorado.gov/benefits-services/health-first-colorado-regional-organizations/",
+  "bf_page": "/early-intervention-aba-therapy-colorado"
+ },
+ "counties": {
+  "larimer": {
+   "name": "Larimer County",
+   "bf_page": "/autism-resources-fort-collins",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "Foothills Gateway, Inc.",
+     "link": "https://www.foothillsgateway.org/programsservices/case-management/children-case-management/",
+     "phone": "970.226.2345"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "Foothills Gateway, Inc.",
+     "link": "https://www.foothillsgateway.org/programsservices/early-intervention/",
+     "phone": "833-733-3734 (Early Intervention Colorado referral line)",
+     "how_to_refer": "Email GetStartedwithEI@state.co.us, call 833-REFER-EI (833-733-3734), or submit the online referral form; fax is 303-866-5944."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Northeast Health Partners (Region 2)",
+     "link": "https://www.nhprae2.org/",
+     "phone": "800-541-6870",
+     "note": "Northeast Health Partners lists Larimer County on its own site, but Health First Colorado's regional organizations page may still show Rocky Mountain Health Plans for Larimer. Confirm with Health First Colorado.",
+     "check_link": "https://www.healthfirstcolorado.gov/benefits-services/health-first-colorado-regional-organizations/"
+    }
+   ]
+  },
+  "weld": {
+   "name": "Weld County",
+   "bf_page": "/autism-resources-greeley",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "Weld County Department of Human Services, Case Management Agency",
+     "link": "https://www.weld.gov/Government/Departments/Human-Services/Support-My-Family/Medical-Assistance/Case-Management-Agency",
+     "phone": "(970) 400-6950"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "Envision",
+     "link": "https://envisionco.org/get-started/",
+     "phone": "(970) 339-5360",
+     "how_to_refer": "Complete the EI Colorado Referral and Release Form with your child's doctor, then fill out the online form on envisionco.org/get-started; Intake Coordinator contacts you."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Northeast Health Partners (Region 2)",
+     "link": "https://www.nhprae2.org/",
+     "phone": "800-541-6870"
+    }
+   ]
+  },
+  "boulder": {
+   "name": "Boulder County",
+   "bf_page": "/autism-resources-boulder",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "A&I Avenues",
+     "link": "https://www.aiavenues.org/intake-enrollment",
+     "phone": "303-439-7011"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "A&I Avenues",
+     "link": "https://www.aiavenues.org/services-for-children/early-intervention",
+     "phone": "303-439-7011",
+     "how_to_refer": "Referral to EI Colorado (doctor, specialist or parent); a state care navigator then contacts you, completes intake and schedules an evaluation."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Colorado Community Health Alliance (Region 3)",
+     "link": "http://www.cchacares.com/",
+     "phone": "855-627-4685"
+    }
+   ]
+  },
+  "jefferson": {
+   "name": "Jefferson County",
+   "bf_page": "/autism-resources-lakewood",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "Jefferson County Human Services, Case Management Agency (CMA) Division",
+     "link": "https://www.jeffco.us/4967/Enrollment",
+     "phone": "303-271-4216"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "Developmental Disabilities Resource Center (DDRC)",
+     "link": "https://www.ddrcco.com/early-intervention",
+     "phone": "303.233.3363",
+     "how_to_refer": "Reach out to DDRC directly to request a developmental screening or evaluation for your child; statewide EI referral line 833-733-3734 also applies."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Colorado Community Health Alliance (Region 3)",
+     "link": "http://www.cchacares.com/",
+     "phone": "855-627-4685"
+    }
+   ]
+  },
+  "denver": {
+   "name": "Denver County",
+   "bf_page": "/autism-resources-denver",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "Rocky Mountain Human Services, Case Management Agency",
+     "link": "https://www.rmhumanservices.org/departments/case-management-services/",
+     "phone": "844-790-7647"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "Rocky Mountain Human Services (Early Intervention / Behavioral Health)",
+     "link": "https://www.rmhumanservices.org/departments/early-intervention-behavioral-health/",
+     "phone": "833-733-3734 (Early Intervention Colorado referral line)",
+     "other_phone": "720-512-1281 (developmental concerns line)",
+     "how_to_refer": "Make a referral to EI Colorado online, call 833-733-3734, or email GetStartedwithEI@state.co.us."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Colorado Access (Region 4)",
+     "link": "http://www.coaccess.com/",
+     "phone": "800-511-5010"
+    }
+   ]
+  },
+  "arapahoe": {
+   "name": "Arapahoe County",
+   "bf_page": "/autism-resources-aurora",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": true,
+     "name": "Developmental Pathways",
+     "link": "https://www.dpcolo.org/programs-services/long-term-care-case-management/",
+     "phone": "303-360-6600"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "Developmental Pathways",
+     "link": "https://www.dpcolo.org/programs-services/early-intervention/",
+     "phone": "303-360-6600, ext. 2, then ext. 1",
+     "how_to_refer": "Complete the online Intake Form (English or Spanish), or phone/email eireferrals@dpcolo.org."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Colorado Access (Region 4)",
+     "link": "http://www.coaccess.com/",
+     "phone": "800-511-5010"
+    }
+   ]
+  },
+  "el-paso": {
+   "name": "El Paso County",
+   "bf_page": "/autism-resources-colorado-springs",
+   "contacts": [
+    {
+     "role": "Case management agency (Medicaid waivers for children)",
+     "confirmed": false,
+     "note": "We have not confirmed this county's case management agency yet. Health First Colorado's case management agency directory lists the agency for every county.",
+     "link": "https://hcpf.colorado.gov/case-management-agency-directory"
+    },
+    {
+     "role": "Early Intervention (children under 3)",
+     "confirmed": true,
+     "name": "The Resource Exchange (TRE)",
+     "link": "https://www.tre.org/services/early-intervention/",
+     "phone": "719.577.9190",
+     "how_to_refer": "Call the Early Childhood Services Team at 719.577.9190 or complete the Early Intervention Referral Form."
+    },
+    {
+     "role": "Health First Colorado regional organization (Medicaid)",
+     "confirmed": true,
+     "name": "Colorado Community Health Alliance (Region 3)",
+     "link": "http://www.cchacares.com/",
+     "phone": "855-627-4685"
+    }
+   ]
+  }
+ },
+ "medicaid": {
+  "program": "Health First Colorado (Colorado Medicaid), Pediatric Behavioral Therapies benefit",
+  "source": "https://hcpf.colorado.gov/pediatric-behavioral-therapies",
+  "source_name": "Colorado Department of Health Care Policy and Financing, Pediatric Behavioral Therapies",
+  "read": "2026-12-06",
+  "steps": [
+   {
+    "step": "Find a contracted provider",
+    "detail": "The state keeps a list of contracted Pediatric Behavioral Therapies providers.",
+    "link": "https://hcpf.colorado.gov/pediatric-behavioral-therapies-provider-list"
+   },
+   {
+    "step": "The provider assesses your child and writes a treatment plan",
+    "detail": "The state page: \"The contracted Medicaid provider will assess your child, put together a treatment plan, and submit a Prior Authorization Request (PAR).\""
+   },
+   {
+    "step": "The provider submits a Prior Authorization Request (PAR)",
+    "detail": "\"All behavioral therapies will need to be authorized prior to the start of treatment.\" The PAR goes to the Department's Utilization Management (UM) vendor \"to review for medical necessity.\""
+   },
+   {
+    "step": "Licensed clinical reviewers review the PAR",
+    "detail": "If records are missing, the UM vendor calls the provider. If the documents do not arrive \"within four (4) business days the PAR will be denied for lack of information.\" Before a denial or partial denial, the doctor who requested the PAR is called for a Peer-to-Peer review."
+   },
+   {
+    "step": "You and your provider get a letter with the decision",
+    "detail": "The letter from the Department's fiscal agent gives the final PAR determination and your rights to appeal if it is denied."
+   },
+   {
+    "step": "If approved, services start",
+    "detail": "\"Each approved PAR is valid for up to six (6) months.\" For another six months, the provider must submit a new PAR."
+   },
+   {
+    "step": "If denied or partly denied",
+    "detail": "Your provider can ask for a PAR Reconsideration or submit a new PAR with more medical information. You can also appeal in writing to the Office of Administrative Courts; the letter must arrive \"no later than thirty (30) calendar days from the date of your Notice of Action.\""
+   }
+  ],
+  "facts": [
+   "An autism diagnosis is not required: \"Behavioral therapy is available to all children currently eligible for Health First Colorado when the service is medically necessary.\"",
+   "Children on an HCBS waiver can get these services: \"All EPSDT services are available to all children receiving Health First Colorado.\"",
+   "If a child is not eligible for Health First Colorado because of income, the state page says the family \"could potentially access Health First Colorado under the Children's Buy In Program.\"",
+   "Questions to the state: HCPF_EPSDT@state.co.us."
+  ],
+  "bf_page": "/aba-therapy-medicaid-colorado",
+  "bf_page_name": "Medicaid ABA therapy in Colorado (Budding Futures ABA)"
+ },
+ "terms": {
+  "shaping": {
+   "name": "Shaping",
+   "definition": "Shaping rewards each attempt that gets closer to a goal, such as a sound that grows into a full word. The bar for the reward rises a little at a time until the child can do the whole skill.",
+   "bf_page": "/aba-teaching-techniques",
+   "aliases": []
+  },
+  "prompting": {
+   "name": "Prompting and prompt fading",
+   "definition": "A prompt is help that lets a child get a response right, such as a point, a model, or a hand-over-hand guide. Prompt fading removes that help step by step so the child does the skill alone.",
+   "bf_page": "/aba-teaching-techniques",
+   "aliases": [
+    "prompt",
+    "prompts",
+    "prompt fading",
+    "fading"
+   ]
+  },
+  "reinforcement": {
+   "name": "Reinforcement",
+   "definition": "Reinforcement means something good follows the right behavior, which makes that behavior more likely next time. Unlike a bribe, it is planned, comes after the right response, and is faded over time.",
+   "bf_page": "/aba-teaching-techniques",
+   "aliases": [
+    "positive reinforcement",
+    "reinforcer"
+   ]
+  },
+  "mand": {
+   "name": "Mand",
+   "definition": "A mand is a request: the child asks for something they want, with a word, a sign, a picture or a device. Mand training often starts ABA language work, because asking for what you want is the most motivating reason to communicate.",
+   "bf_page": "/aba-therapy-for-nonverbal-children",
+   "aliases": [
+    "mands",
+    "mand training",
+    "manding"
+   ]
+  },
+  "discrete trial training": {
+   "name": "Discrete trial training (DTT)",
+   "definition": "Discrete trial training teaches a skill in small steps, practicing one step at a time in short trials. Each trial has three parts: a clear cue, the child's response, and a quick reward for the right response.",
+   "bf_page": "/discrete-trial-training-aba",
+   "aliases": [
+    "dtt",
+    "discrete trial",
+    "discrete trials",
+    "discrete trial teaching"
+   ]
+  },
+  "natural environment teaching": {
+   "name": "Natural environment teaching (NET)",
+   "definition": "Natural environment teaching builds skills during play and everyday routines instead of at a table. It starts with what the child wants in the moment, which helps the skill carry over to real life.",
+   "bf_page": "/natural-environment-teaching-aba",
+   "aliases": [
+    "net",
+    "natural environment training",
+    "naturalistic teaching"
+   ]
+  },
+  "vb-mapp": {
+   "name": "VB-MAPP",
+   "definition": "The VB-MAPP (Verbal Behavior Milestones Assessment and Placement Program) checks 170 language, learning and social milestones across three levels, up to 48 months of development. A BCBA uses a skills assessment like this as the starting point for a child's treatment goals.",
+   "bf_page": "/services-initial-evaluation",
+   "aliases": [
+    "vbmapp",
+    "vb mapp",
+    "verbal behavior milestones assessment and placement program"
+   ]
+  },
+  "extinction burst": {
+   "name": "Extinction burst",
+   "definition": "An extinction burst is a short spike in a behavior when an old strategy stops working for the child. A good plan expects it, keeps everyone safe, and strongly reinforces the new skill so the spike passes.",
+   "bf_page": "/aba-therapy-for-aggression",
+   "aliases": [
+    "extinction",
+    "behavior spike"
+   ]
+  },
+  "functional behavior assessment": {
+   "name": "Functional behavior assessment (FBA)",
+   "definition": "A functional behavior assessment is how a BCBA finds out why a behavior keeps happening. It uses interviews, rating scales and ABC observations (what happens before, the behavior, and what happens right after) to find the behavior's purpose.",
+   "bf_page": "/functional-behavior-assessment",
+   "aliases": [
+    "fba",
+    "functional behavioral assessment",
+    "abc data"
+   ]
+  },
+  "bcba": {
+   "name": "BCBA (Board Certified Behavior Analyst)",
+   "definition": "A BCBA is the clinician responsible for a child's ABA treatment plan. The BCBA assesses the child, turns the results into goals, and supervises the therapists who deliver the sessions.",
+   "bf_page": "/bcba-supervision-aba-therapy",
+   "aliases": [
+    "board certified behavior analyst",
+    "behavior analyst"
+   ]
+  },
+  "rbt": {
+   "name": "RBT (Registered Behavior Technician)",
+   "definition": "An RBT delivers ABA sessions under a BCBA's supervision. The BCBA watches sessions and reviews the data the RBT collects to check the plan is followed as written.",
+   "bf_page": "/bcba-supervision-aba-therapy",
+   "aliases": [
+    "registered behavior technician",
+    "behavior technician"
+   ]
+  },
+  "prior authorization": {
+   "name": "Prior authorization (PAR)",
+   "definition": "Prior authorization is the payer's review of the assessment, the treatment plan and the records before ABA can start. Health First Colorado calls it a Prior Authorization Request (PAR), and it is a review step, not a guarantee of approval.",
+   "bf_page": "/aba-prior-authorization-help",
+   "aliases": [
+    "par",
+    "prior authorization request",
+    "prior auth",
+    "preauthorization",
+    "pre-authorization"
+   ]
+  },
+  "generalization": {
+   "name": "Generalization",
+   "definition": "Generalization is whether a skill learned in therapy shows up at home, at school and in the community. Good ABA plans build it in on purpose, because it does not happen by accident.",
+   "bf_page": "/generalization-in-aba",
+   "aliases": [
+    "generalisation",
+    "skill generalization"
+   ]
+  },
+  "task analysis": {
+   "name": "Task analysis and chaining",
+   "definition": "Task analysis breaks a routine, such as washing hands, into small steps. Chaining then teaches those steps in order until the child can do the whole routine.",
+   "bf_page": "/what-are-the-5-types-of-teaching-in-aba",
+   "aliases": [
+    "chaining",
+    "task analysis and chaining",
+    "forward chaining",
+    "backward chaining"
+   ]
+  },
+  "echolalia": {
+   "name": "Echolalia",
+   "definition": "Echolalia is repeating words or phrases heard from someone else. Immediate echolalia happens within two turns of conversation; delayed echolalia comes later, sometimes hours or weeks afterward, often from shows or routines.",
+   "bf_page": "/immediate-echolalia",
+   "aliases": [
+    "immediate echolalia",
+    "delayed echolalia",
+    "scripting"
+   ]
+  }
+ },
+ "bf": {
+  "name": "Budding Futures ABA",
+  "facts": [
+   "Budding Futures ABA is an ABA therapy provider for children with autism in every Colorado city, with three services: in-home ABA, ABA in school (when the school allows it) and early intervention for toddlers from 18 months.",
+   "Ages 18 months to 18.",
+   "Rated 5.0 on Google from 21 reviews (December 2026).",
+   "A BCBA supervises about 20% of therapy hours, four times the BACB minimum, and every plan includes parent coaching.",
+   "Sessions are play-based and assent-based, using Natural Environment Teaching (NET), with no punishment-based techniques.",
+   "Health First Colorado (Colorado Medicaid) accepted, usually $0 for families. Medicaid needs a qualifying diagnosis (not only autism) and an evaluation that recommends therapy.",
+   "Also works with Aetna, Cigna, UnitedHealthcare, Anthem and TRICARE.",
+   "No waitlist.",
+   "First session in 2 to 4 weeks.",
+   "Benefits check within 48 hours.",
+   "Based in Denver: 7900 East Union Ave, Suite 1100, Denver, CO 80237.",
+   "Clinical Director: Rachel Blackburn, BCBA."
+  ],
+  "phone": "(720) 613-8837",
+  "email": "info@buddingfuturesaba.com",
+  "contact_form": "/#cta",
+  "home": "/",
+  "statewide_page": "/aba-therapy-colorado",
+  "in_home_page": "/services-in-home-aba",
+  "school_page": "/school-based-aba-therapy-provider-colorado",
+  "ei_page": "/early-intervention-aba-therapy-colorado",
+  "cities": {
+   "denver": "/aba-therapy-provider-denver-co-medicaid-no-waitlist",
+   "aurora": "/aba-therapy-provider-aurora-co-medicaid-no-waitlist",
+   "colorado springs": "/aba-therapy-provider-colorado-springs-co-medicaid-no-waitlist",
+   "arvada": "/aba-therapy-provider-arvada-co-medicaid-no-waitlist",
+   "westminster": "/aba-therapy-provider-westminster-co-medicaid-no-waitlist",
+   "loveland": "/aba-therapy-provider-loveland-co-medicaid-no-waitlist",
+   "fort collins": "/aba-therapy-kids-fort-collins",
+   "lakewood": "/aba-therapy-lakewood",
+   "centennial": "/aba-therapy-centennial",
+   "highlands ranch": "/aba-therapy-highlands-ranch",
+   "boulder": "/aba-therapy-boulder",
+   "grand junction": "/aba-therapy-grand-junction",
+   "littleton": "/aba-therapy-littleton",
+   "broomfield": "/aba-therapy-broomfield",
+   "windsor": "/aba-therapy-windsor",
+   "wellington": "/aba-therapy-wellington",
+   "timnath": "/aba-therapy-timnath",
+   "berthoud": "/aba-therapy-berthoud",
+   "thornton": "/aba-therapy-kids-thornton",
+   "greeley": "/aba-therapy-kids-greeley",
+   "pueblo": "/aba-therapy-kids-pueblo"
+  }
+ }
+}
