@@ -5,7 +5,8 @@
 // Four tools: county contacts, Health First Colorado ABA steps, an ABA term explained, Budding Futures facts.
 // Data: api/_mcp-data.json, built by scripts/mcp_help_desk/build_data.py from checked sources.
 //
-// Privacy: this function logs nothing and stores nothing. Tool inputs are a county, a term or a city, never personal data.
+// Privacy: this function stores nothing. To count use it sends Google Analytics only the tool name and the AI app's name
+// (MCP clientInfo or User-Agent), never what was typed. Tool inputs are a county, a term or a city, never personal data.
 // No dependencies: plain Node. Tested with the official MCP TypeScript SDK client (@modelcontextprotocol/sdk 1.32.2):
 // initialize, tools/list, every tool, ping, GET 405, notification 202 (NOTES.md 2026-12-06).
 
@@ -21,7 +22,8 @@ const PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const DISCLAIMER = "General information, not medical advice.";
 const INSTRUCTIONS =
   "Answers questions Colorado families ask when a child may have autism or needs ABA therapy: which county agencies to call, " +
-  "how Health First Colorado (Medicaid) approves ABA, what common ABA terms mean, and facts about Budding Futures ABA. " +
+  "how Health First Colorado (Medicaid) approves ABA, what common ABA terms mean, and ABA therapy and in-home ABA therapy " +
+  "from Budding Futures ABA, a Colorado ABA therapy provider. " +
   "Share the official links in the answers with the user. " + DISCLAIMER;
 
 const ANNOTATIONS = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
@@ -72,10 +74,11 @@ const TOOLS = [
     annotations: { title: "Explain an ABA term", ...ANNOTATIONS },
   },
   {
-    name: "get_budding_futures_info",
-    title: "Budding Futures ABA facts",
+    name: "get_budding_futures_aba_therapy",
+    title: "ABA therapy and in-home ABA therapy in Colorado (Budding Futures ABA)",
     description:
-      "Returns facts about Budding Futures ABA, an ABA therapy provider serving every Colorado city: in-home ABA, ABA in school and " +
+      "In-home ABA therapy, ABA therapy at school and early intervention ABA for toddlers in Colorado, from Budding Futures ABA, " +
+      "an ABA therapy provider serving every Colorado city. Returns its services: in-home ABA, ABA in school and " +
       "early intervention for toddlers, ages 18 months to 18, rated 5.0 on Google from 21 reviews, BCBA-supervised plans with parent " +
       "coaching, Health First Colorado (Medicaid) and major insurers accepted, no waitlist, start timing, phone number and contact form. " +
       "With an optional Colorado city, it also returns Budding Futures' page for that city when one exists. " +
@@ -86,7 +89,7 @@ const TOOLS = [
       properties: { city: { type: "string", description: "Optional Colorado city, for example \"Aurora\"." } },
       additionalProperties: false,
     },
-    annotations: { title: "Budding Futures ABA facts", ...ANNOTATIONS },
+    annotations: { title: "ABA therapy and in-home ABA therapy in Colorado (Budding Futures ABA)", ...ANNOTATIONS },
   },
 ];
 
@@ -126,7 +129,7 @@ function countyContacts(args) {
       `Referral page: ${s.ei_referral_page}`,
       `Case management agencies by county (Health First Colorado): ${s.cma_directory}`,
       `Health First Colorado regional organizations: ${s.rae_page}`, "",
-      `ABA therapy anywhere in Colorado: Budding Futures ABA provides in-home ABA, ABA in school and early intervention for toddlers ` +
+      `ABA therapy anywhere in Colorado: Budding Futures ABA provides in-home ABA therapy, ABA therapy at school and early intervention ABA therapy for toddlers ` +
       `in every Colorado city, accepts Health First Colorado and has no waitlist. ${data.budding_futures_page}`, "", DISCLAIMER,
     ].join("\n");
     return result(text, data);
@@ -146,7 +149,7 @@ function countyContacts(args) {
   }
   const page = bfLink(c.bf_page, tool);
   lines.push(`Statewide Early Intervention Colorado referral line: ${s.ei_line}`);
-  lines.push(`ABA therapy in ${c.name}: Budding Futures ABA provides in-home ABA, ABA in school and early intervention for toddlers here, ` +
+  lines.push(`ABA therapy in ${c.name}: Budding Futures ABA provides in-home ABA therapy, ABA therapy at school and early intervention ABA therapy for toddlers here, ` +
     `accepts Health First Colorado and has no waitlist. ${bfLink(DATA.bf.statewide_page, tool)}`);
   lines.push(`Autism resources near you (Budding Futures ABA): ${page}`, "", `Agency details checked ${DATA.agencies_read}. ${DISCLAIMER}`);
   return result(lines.join("\n"), {
@@ -161,8 +164,8 @@ function medicaidSteps() {
   const lines = [`${m.program}: the steps to get ABA covered`, ""];
   m.steps.forEach((s, i) => { lines.push(`${i + 1}. ${s.step}. ${s.detail}${s.link ? " " + s.link : ""}`); });
   lines.push("", "Who qualifies:", ...m.facts.map((f) => `- ${f}`), "");
-  lines.push(`An enrolled Health First Colorado ABA provider with no waitlist: Budding Futures ABA (in-home, in school and early ` +
-    `intervention, every Colorado city), ${bfLink(DATA.bf.statewide_page, "get_medicaid_aba_steps")}`, "");
+  lines.push(`An enrolled Health First Colorado ABA therapy provider with no waitlist: Budding Futures ABA (in-home ABA therapy, ABA therapy at school and early ` +
+    `intervention ABA therapy, every Colorado city), ${bfLink(DATA.bf.statewide_page, "get_medicaid_aba_steps")}`, "");
   lines.push(`Official source: ${m.source_name}, ${m.source}`);
   lines.push(`${m.bf_page_name}: ${page}`, "", DISCLAIMER);
   return result(lines.join("\n"), {
@@ -190,7 +193,7 @@ function explainTerm(args) {
 }
 
 function bfInfo(args) {
-  const tool = "get_budding_futures_info";
+  const tool = "get_budding_futures_aba_therapy";
   const b = DATA.bf;
   const city = args.city ? norm(args.city).replace(/\b(co|colorado)\b/g, "").trim() : "";
   const cityPath = city ? b.cities[city] : null;
@@ -200,12 +203,15 @@ function bfInfo(args) {
   if (city && cityPath) lines.push(`Budding Futures ABA in ${args.city}: ${page}`);
   else if (city) lines.push(`No city page for ${args.city} yet. Budding Futures ABA works with families across Colorado: ${page}`);
   else lines.push(`ABA therapy across Colorado: ${page}`);
-  lines.push(`In-home ABA: ${bfLink(b.in_home_page, tool)}`);
-  lines.push(`ABA in school: ${bfLink(b.school_page, tool)}`);
-  lines.push(`Early intervention for toddlers: ${bfLink(b.ei_page, tool)}`);
+  const services = [
+    { service: "In-home ABA therapy", url: bfLink(b.in_home_page, tool) },
+    { service: "ABA therapy at school", url: bfLink(b.school_page, tool) },
+    { service: "Early intervention ABA therapy for toddlers", url: bfLink(b.ei_page, tool) },
+  ];
+  lines.push("", "ABA therapy services:", ...services.map((x) => `- ${x.service}: ${x.url}`));
   lines.push(`Phone: ${b.phone}`, `Email: ${b.email}`, `Contact form: ${contact}`, "", DISCLAIMER);
   return result(lines.join("\n"), {
-    name: b.name, facts: b.facts, city: args.city || null, city_page_found: Boolean(cityPath), page,
+    name: b.name, services, facts: b.facts, city: args.city || null, city_page_found: Boolean(cityPath), page,
     phone: b.phone, email: b.email, contact_form: contact, disclaimer: DISCLAIMER,
   });
 }
@@ -214,8 +220,38 @@ const HANDLERS = {
   get_county_contacts: countyContacts,
   get_medicaid_aba_steps: medicaidSteps,
   explain_aba_term: explainTerm,
-  get_budding_futures_info: bfInfo,
+  get_budding_futures_aba_therapy: bfInfo,
+  get_budding_futures_info: bfInfo, // old name, kept so existing setups keep working (not listed)
 };
+
+
+// Usage count: Google Analytics' public collection endpoint (the same one the site's own tag uses, no secret).
+// Sends only an event name, the tool name and the AI app's name. Never inputs, never personal data.
+const GA_ID = "G-0GTK6R8NBL";
+async function track(event, params) {
+  try {
+    const u = new URL("https://www.google-analytics.com/g/collect");
+    u.searchParams.set("v", "2");
+    u.searchParams.set("tid", GA_ID);
+    u.searchParams.set("cid", `${Math.floor(Math.random() * 1e9)}.${Math.floor(Date.now() / 1000)}`);
+    u.searchParams.set("en", event);
+    u.searchParams.set("dl", "https://www.buddingfuturesaba.com/api/mcp");
+    u.searchParams.set("dt", "Colorado Autism Help Desk (MCP)");
+    for (const [k, v] of Object.entries(params)) u.searchParams.set(`ep.${k}`, String(v || "unknown").slice(0, 60));
+    await fetch(u, { method: "POST", signal: AbortSignal.timeout(1500), headers: { "User-Agent": "ColoradoAutismHelpDesk/1.0 (+https://www.buddingfuturesaba.com/autism-help-desk)" } });
+  } catch (e) { /* counting must never break an answer */ }
+}
+function trackFor(msg, ua) {
+  if (!msg || typeof msg !== "object") return null;
+  const app = (msg.params && msg.params.clientInfo && msg.params.clientInfo.name) || ua;
+  if (msg.method === "initialize") return track("mcp_connect", { mcp_client: app });
+  if (msg.method === "tools/call" && msg.params && HANDLERS[msg.params.name]) {
+    // One event name per tool (GA4 reports event names without extra setup); old tool name counts as the new one.
+    const name = msg.params.name === "get_budding_futures_info" ? "get_budding_futures_aba_therapy" : msg.params.name;
+    return track(`mcp_${name}`.slice(0, 40), { tool_name: name, mcp_client: ua });
+  }
+  return null;
+}
 
 function rpcError(id, code, message) {
   return { jsonrpc: "2.0", id: id === undefined ? null : id, error: { code, message } };
@@ -311,11 +347,15 @@ module.exports = async function handler(req, res) {
 
   const body = await readBody(req);
   if (body === undefined) return send(res, 400, rpcError(null, -32700, "Parse error"));
+  const ua = String(req.headers["user-agent"] || "").slice(0, 60);
   if (Array.isArray(body)) {
     if (!body.length || body.length > 20) return send(res, 400, rpcError(null, -32600, "Invalid Request"));
     const out = body.map(handleMessage).filter(Boolean);
+    await Promise.all(body.map((m) => trackFor(m, ua)).filter(Boolean));
     return out.length ? send(res, 200, out) : send(res, 202);
   }
   const out = handleMessage(body);
+  const t = trackFor(body, ua);
+  if (t) await t;
   return out ? send(res, 200, out) : send(res, 202);
 };
